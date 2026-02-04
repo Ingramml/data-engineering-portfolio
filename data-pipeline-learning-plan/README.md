@@ -47,7 +47,7 @@
 
 #### Week 2: ETL Fundamentals
 - [X] **Mon-Wed (3 hrs):** Coursera - Module 2: ETL & ELT Processes
-- [ ] **Thu-Fri (2 hrs):** Packt book - Chapter 3 (Components of Airflow)
+- [X] **Thu-Fri (2 hrs):** Packt book - Chapter 3 (Components of Airflow)
 - [ ] **Sat (2 hrs):** Write your first DAG - "Hello World" pipeline
 - [ ] **Sun (1 hr):** Document what you learned in a blog post or notes
 
